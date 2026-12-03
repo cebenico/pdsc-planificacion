@@ -102,7 +102,7 @@ flowchart LR
 | 3.3.3 | L2 | Implementar Fin de uso + incidencias | CU Registrar fin de uso + Añadir incidencias | Desarrollo · Manu | 6,2 |
 | 3.3.4 | L3 | Implementar Recepción de pista | CU Registrar recepción de pista reparada | Desarrollo · Manu | 6,2 |
 | 3.4.1 | M | Probar casos válidos e inválidos (JUnit 5) | CU probados | QA · Guille + Manu | 2,1 c/u |
-| 3.4.2 | S | Revisar coherencia diseño-código | Revisión diseño-código | QA · Guille | 1,6 |
+| 3.4.2 | S | Revisar coherencia diseño-código | Revisión diseño-código | Diseño · Guille | 1,6 |
 | 4.1.1 | R | Entregar repo y dar acceso Reporter | Entrega (repo + PDF + web) | GitAdmin · Manu | 1 |
 
 E, F, H, I, J1 y J2 incluyen 0,5 h para redactar la sección de su diagrama. Por eso 2.6.2 solo integra.

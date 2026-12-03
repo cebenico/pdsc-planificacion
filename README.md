@@ -2,7 +2,7 @@
 
 Documentos de planificación del proyecto de Planificación y Diseño de Sistemas Computacionales (UVa, curso 2026-27).
 
-Equipo: Nico (Admin de Planificación), Manu (GitAdmin) y Guille (BD y diseño). Entrega objetivo: 18/12/2026.
+Equipo: Nico (jefe de proyecto, Admin de Planificación y documentación), Manu (GitAdmin y desarrollo) y Guille (análisis-diseño y BD). Entrega objetivo: 18/12/2026.
 
 ## Documentos
 
