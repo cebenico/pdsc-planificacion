@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="PDSC 2026-27 · PistaLibre" company="UVa" webLink="" view-date="2026-11-16" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2.3247" locale="es">
+  <description><![CDATA[]]></description>
+  <view zooming-state="default:2" id="gantt-chart">
+    <field id="tpd3" name="Nombre" width="260" order="0"/>
+    <field id="tpd4" name="Fecha de inicio" width="80" order="1"/>
+    <field id="tpd5" name="Fecha de fin" width="80" order="2"/>
+    <field id="tpc3" name="Horas" width="50" order="3"/>
+  </view>
+  <view id="resource-table">
+    <field id="0" name="Nombre" width="210" order="0"/>
+    <field id="1" name="Función por defecto" width="86" order="1"/>
+  </view>
+  <calendars>
+    <day-types>
+      <day-type id="0"/>
+      <day-type id="1"/>
+      <default-week id="1" name="default" sun="0" mon="0" tue="0" wed="0" thu="0" fri="0" sat="0"/>
+      <only-show-weekends value="false"/>
+      <overriden-day-types/>
+      <days/>
+    </day-types>
+    <date year="2026" month="12" date="14" type="HOLIDAY"><![CDATA[Examen PDSC]]></date>
+    <date year="2026" month="12" date="15" type="HOLIDAY"><![CDATA[Examen PDSC]]></date>
+  </calendars>
+  <tasks empty-milestones="true">
+    <taskproperties>
+      <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+      <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+      <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+      <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+      <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+      <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+      <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+      <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+      <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+      <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+      <taskproperty id="tpc0" name="WBS" type="custom" valuetype="text" defaultvalue=""/>
+      <taskproperty id="tpc1" name="Letra" type="custom" valuetype="text" defaultvalue=""/>
+      <taskproperty id="tpc2" name="Rol" type="custom" valuetype="text" defaultvalue=""/>
+      <taskproperty id="tpc3" name="Horas" type="custom" valuetype="double" defaultvalue="0"/>
+    </taskproperties>
+    <task id="5" name="H0 · Inicio" color="#1F4E78" meeting="true" start="2026-11-19" duration="0" complete="0" expand="true">
+      <depend id="10" type="2" difference="0" hardness="Rubber"/>
+      <depend id="11" type="2" difference="0" hardness="Rubber"/>
+    </task>
+    <task id="0" name="0. Arrancar el proyecto" color="#5B9BD5" meeting="false" start="2026-11-19" duration="6" complete="0" expand="true">
+      <task id="10" name="0.1 Crear repo GitLab, ramas y plantillas" color="#8cb6ce" meeting="false" start="2026-11-19" duration="6" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="0.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="GitAdmin"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+        <depend id="23" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="11" name="0.2 Estudiar el enunciado" color="#8cb6ce" meeting="false" start="2026-11-23" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 2 h, Manu 3 h, Guille 3 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="0.2"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="Todos"/>
+        <customproperty taskproperty-id="tpc3" value="8"/>
+        <depend id="22" type="2" difference="0" hardness="Rubber"/>
+      </task>
+    </task>
+    <task id="1" name="1. Gestión del proyecto" color="#5B9BD5" meeting="false" start="2026-11-19" duration="32" complete="0" expand="true">
+      <task id="49" name="1.3 Seguimiento: reuniones y actas" color="#8cb6ce" meeting="false" start="2026-11-19" duration="31" complete="0" expand="true">
+        <notes><![CDATA[En curso. Horas reales: Nico 14.2 h, Manu 12 h, Guille 12 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.3"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="38.2"/>
+      </task>
+      <task id="12" name="1.2.1 Recoger fichas y repartir roles" color="#8cb6ce" meeting="false" start="2026-11-23" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 1 h, Manu 1 h, Guille 1 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.2.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="3"/>
+        <depend id="16" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="13" name="1.1.1 Elaborar PBS alto nivel" color="#8cb6ce" meeting="false" start="2026-11-24" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 0.9 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.1.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="0.9"/>
+        <depend id="14" type="2" difference="0" hardness="Rubber"/>
+        <depend id="17" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="14" name="1.1.2 Elaborar PFD" color="#8cb6ce" meeting="false" start="2026-11-25" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.1.2"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+        <depend id="15" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="15" name="1.1.3 Elaborar WBS" color="#8cb6ce" meeting="false" start="2026-11-28" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 2.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.1.3"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="2.5"/>
+        <depend id="16" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="17" name="1.5.1 Publicar web v1" color="#8cb6ce" meeting="false" start="2026-11-30" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 3 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.5.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="3"/>
+        <depend id="47" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="16" name="1.1.4 Construir red PERT e histograma" color="#8cb6ce" meeting="false" start="2026-11-30" duration="3" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 6 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.1.4"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="6"/>
+        <depend id="6" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="41" name="O · 1.4.1 Gantt, hitos y tarifas" color="#8cb6ce" meeting="false" start="2026-12-03" duration="14" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.4.1"/>
+        <customproperty taskproperty-id="tpc1" value="O"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="5"/>
+      </task>
+      <task id="46" name="1.4.3 Hacer los diagramas reales (nueva)" color="#CCC0DA" meeting="false" start="2026-12-17" duration="5" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 9 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.4.3"/>
+        <customproperty taskproperty-id="tpc1" value="nueva"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="9"/>
+      </task>
+      <task id="47" name="1.5.2 Publicar la web definitiva (nueva)" color="#CCC0DA" meeting="false" start="2026-12-19" duration="4" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 1.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.5.2"/>
+        <customproperty taskproperty-id="tpc1" value="nueva"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="1.5"/>
+      </task>
+      <task id="42" name="Q · 1.4.2 Cierre y PDF de planificación" color="#8cb6ce" meeting="false" start="2026-12-21" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="1.4.2"/>
+        <customproperty taskproperty-id="tpc1" value="Q"/>
+        <customproperty taskproperty-id="tpc2" value="PM"/>
+        <customproperty taskproperty-id="tpc3" value="5"/>
+      </task>
+    </task>
+    <task id="2" name="2. Diseño" color="#5B9BD5" meeting="false" start="2026-11-23" duration="28" complete="0" expand="true">
+      <task id="19" name="2.3.1 Modelar arquitectura lógica" color="#8cb6ce" meeting="false" start="2026-11-23" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 4 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.3.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="4"/>
+        <depend id="20" type="2" difference="0" hardness="Rubber"/>
+        <depend id="27" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="18" name="2.1.1 Decidir entorno tecnológico" color="#8cb6ce" meeting="false" start="2026-11-24" duration="7" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 2 h, Manu 1.5 h, Guille 1.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.1.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="Todos"/>
+        <customproperty taskproperty-id="tpc3" value="5"/>
+        <depend id="24" type="2" difference="0" hardness="Rubber"/>
+        <depend id="27" type="2" difference="0" hardness="Rubber"/>
+        <depend id="28" type="2" difference="0" hardness="Rubber"/>
+        <depend id="44" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="20" name="2.3.2 Modelar estilo de descomposición" color="#8cb6ce" meeting="false" start="2026-11-29" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 3.2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.3.2"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="3.2"/>
+        <depend id="21" type="2" difference="0" hardness="Rubber"/>
+        <depend id="26" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="22" name="2.2.1 Dibujar mockups" color="#8cb6ce" meeting="false" start="2026-12-01" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 1.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.2.1"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño UI"/>
+        <customproperty taskproperty-id="tpc3" value="1.5"/>
+        <depend id="25" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="21" name="2.3.3 Modelar estilo de usos" color="#8cb6ce" meeting="false" start="2026-12-01" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 2.2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.3.3"/>
+        <customproperty taskproperty-id="tpc1" value="—"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="2.2"/>
+        <depend id="31" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="26" name="E · 2.3.4 Modelar generalización" color="#8cb6ce" meeting="false" start="2026-12-01" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.3.4"/>
+        <customproperty taskproperty-id="tpc1" value="E"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+        <depend id="28" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="25" name="D · 2.2.2 Reescribir los 4 CU en diseño" color="#8cb6ce" meeting="false" start="2026-12-03" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.2.2"/>
+        <customproperty taskproperty-id="tpc1" value="D"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño UI"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+        <depend id="31" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="28" name="F · 2.4.1 Diseñar modelo de datos" color="#8cb6ce" meeting="false" start="2026-12-03" duration="4" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 4 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.4.1"/>
+        <customproperty taskproperty-id="tpc1" value="F"/>
+        <customproperty taskproperty-id="tpc2" value="BD"/>
+        <customproperty taskproperty-id="tpc3" value="4"/>
+      </task>
+      <task id="24" name="A · 2.1.2 Decisiones tecnológicas (hamaca)" color="#8cb6ce" meeting="false" start="2026-12-03" duration="17" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 0.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.1.2"/>
+        <customproperty taskproperty-id="tpc1" value="A"/>
+        <customproperty taskproperty-id="tpc2" value="Documentación"/>
+        <customproperty taskproperty-id="tpc3" value="0.5"/>
+      </task>
+      <task id="27" name="H · 2.3.5 Modelar C&amp;C y despliegue" color="#8cb6ce" meeting="false" start="2026-12-06" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 2.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.3.5"/>
+        <customproperty taskproperty-id="tpc1" value="H"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="2.5"/>
+        <depend id="7" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="31" name="I · 2.5.1 Clases de diseño (4 CU)" color="#8cb6ce" meeting="false" start="2026-12-06" duration="3" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 7 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.5.1"/>
+        <customproperty taskproperty-id="tpc1" value="I"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="7"/>
+        <depend id="32" type="2" difference="0" hardness="Rubber"/>
+        <depend id="33" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="32" name="J1 · 2.5.2 Secuencia Consultar pistas" color="#8cb6ce" meeting="false" start="2026-12-09" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 4.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.5.2"/>
+        <customproperty taskproperty-id="tpc1" value="J1"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="4.5"/>
+        <depend id="7" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="33" name="J2 · 2.5.3 Secuencia Recepción de pista" color="#8cb6ce" meeting="false" start="2026-12-12" duration="4" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 3.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.5.3"/>
+        <customproperty taskproperty-id="tpc1" value="J2"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="3.5"/>
+      </task>
+      <task id="45" name="2.6.3 Revisar los diagramas (nueva)" color="#CCC0DA" meeting="false" start="2026-12-17" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 3.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.6.3"/>
+        <customproperty taskproperty-id="tpc1" value="nueva"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="3.5"/>
+        <depend id="40" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="40" name="N · 2.6.2 Integrar PDF y modelo «Design»" color="#8cb6ce" meeting="false" start="2026-12-21" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Nico 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.6.2"/>
+        <customproperty taskproperty-id="tpc1" value="N"/>
+        <customproperty taskproperty-id="tpc2" value="Documentación"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+      </task>
+      <task id="48" name="2.6.4 Revisión final del PDF (nueva)" color="#CCC0DA" meeting="false" start="2026-12-22" duration="1" complete="100" expand="true">
+        <notes><![CDATA[]]></notes>
+        <customproperty taskproperty-id="tpc0" value="2.6.4"/>
+        <customproperty taskproperty-id="tpc1" value="nueva"/>
+        <customproperty taskproperty-id="tpc2" value="Todos"/>
+        <customproperty taskproperty-id="tpc3" value="0"/>
+      </task>
+    </task>
+    <task id="3" name="3. Implementación" color="#5B9BD5" meeting="false" start="2026-11-30" duration="20" complete="0" expand="true">
+      <task id="23" name="B · 3.1.2 Crear esqueleto Spring Boot" color="#8cb6ce" meeting="false" start="2026-11-30" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 4 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.1.2"/>
+        <customproperty taskproperty-id="tpc1" value="B"/>
+        <customproperty taskproperty-id="tpc2" value="Desarrollo"/>
+        <customproperty taskproperty-id="tpc3" value="4"/>
+        <depend id="29" type="2" difference="0" hardness="Rubber"/>
+        <depend id="30" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="30" name="C · 3.1.3 Configurar CI en GitLab" color="#8cb6ce" meeting="false" start="2026-12-03" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.1.3"/>
+        <customproperty taskproperty-id="tpc1" value="C"/>
+        <customproperty taskproperty-id="tpc2" value="GitAdmin"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+        <depend id="43" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="29" name="G · 3.2.1 Scripts SQL y datos" color="#8cb6ce" meeting="false" start="2026-12-06" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 1.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.2.1"/>
+        <customproperty taskproperty-id="tpc1" value="G"/>
+        <customproperty taskproperty-id="tpc2" value="BD"/>
+        <customproperty taskproperty-id="tpc3" value="1.5"/>
+        <depend id="34" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="34" name="K · 3.3.1 Impl. Identificarse y menús" color="#8cb6ce" meeting="false" start="2026-12-08" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.3.1"/>
+        <customproperty taskproperty-id="tpc1" value="K"/>
+        <customproperty taskproperty-id="tpc2" value="Desarrollo"/>
+        <customproperty taskproperty-id="tpc3" value="5"/>
+        <depend id="35" type="2" difference="0" hardness="Rubber"/>
+        <depend id="37" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="36" name="L2 · 3.3.3 Impl. Fin de uso + incidencias" color="#8cb6ce" meeting="false" start="2026-12-09" duration="3" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 7 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.3.3"/>
+        <customproperty taskproperty-id="tpc1" value="L2"/>
+        <customproperty taskproperty-id="tpc2" value="Desarrollo"/>
+        <customproperty taskproperty-id="tpc3" value="7"/>
+        <depend id="38" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="35" name="L1 · 3.3.2 Impl. Consultar pistas" color="#8cb6ce" meeting="false" start="2026-12-10" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 2 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.3.2"/>
+        <customproperty taskproperty-id="tpc1" value="L1"/>
+        <customproperty taskproperty-id="tpc2" value="Desarrollo"/>
+        <customproperty taskproperty-id="tpc3" value="2"/>
+        <depend id="38" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="37" name="L3 · 3.3.4 Impl. Recepción de pista" color="#8cb6ce" meeting="false" start="2026-12-11" duration="3" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 6.5 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.3.4"/>
+        <customproperty taskproperty-id="tpc1" value="L3"/>
+        <customproperty taskproperty-id="tpc2" value="Desarrollo"/>
+        <customproperty taskproperty-id="tpc3" value="6.5"/>
+        <depend id="38" type="2" difference="0" hardness="Rubber"/>
+      </task>
+      <task id="44" name="3.1.4 Pedir y preparar la VM (nueva)" color="#CCC0DA" meeting="false" start="2026-12-17" duration="4" complete="100" expand="true">
+        <notes><![CDATA[]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.1.4"/>
+        <customproperty taskproperty-id="tpc1" value="nueva"/>
+        <customproperty taskproperty-id="tpc2" value="BD"/>
+        <customproperty taskproperty-id="tpc3" value="0"/>
+      </task>
+      <task id="38" name="M · 3.4.1 Probar válidos e inválidos" color="#8cb6ce" meeting="false" start="2026-12-20" duration="2" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 2.1 h, Manu 2.1 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.4.1"/>
+        <customproperty taskproperty-id="tpc1" value="M"/>
+        <customproperty taskproperty-id="tpc2" value="QA"/>
+        <customproperty taskproperty-id="tpc3" value="4.2"/>
+      </task>
+      <task id="39" name="S · 3.4.2 Coherencia diseño-código" color="#8cb6ce" meeting="false" start="2026-12-21" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Guille 1.6 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="3.4.2"/>
+        <customproperty taskproperty-id="tpc1" value="S"/>
+        <customproperty taskproperty-id="tpc2" value="Diseño"/>
+        <customproperty taskproperty-id="tpc3" value="1.6"/>
+      </task>
+    </task>
+    <task id="4" name="4. Entrega" color="#5B9BD5" meeting="false" start="2026-12-22" duration="1" complete="0" expand="true">
+      <task id="43" name="R · 4.1.1 Entrega (repo + Reporter)" color="#8cb6ce" meeting="false" start="2026-12-22" duration="1" complete="100" expand="true">
+        <notes><![CDATA[Horas reales: Manu 1 h.]]></notes>
+        <customproperty taskproperty-id="tpc0" value="4.1.1"/>
+        <customproperty taskproperty-id="tpc1" value="R"/>
+        <customproperty taskproperty-id="tpc2" value="GitAdmin"/>
+        <customproperty taskproperty-id="tpc3" value="1"/>
+      </task>
+    </task>
+    <task id="6" name="H1 · Plan base aprobado" color="#1F4E78" meeting="true" start="2026-12-03" duration="0" complete="0" expand="true">
+      <depend id="41" type="2" difference="0" hardness="Rubber"/>
+    </task>
+    <task id="7" name="H2 · Diseño cerrado" color="#1F4E78" meeting="true" start="2026-12-17" duration="0" complete="0" expand="true">
+      <depend id="45" type="2" difference="0" hardness="Rubber"/>
+    </task>
+    <task id="8" name="H3 · Código congelado" color="#1F4E78" meeting="true" start="2026-12-21" duration="0" complete="0" expand="true">
+      <depend id="43" type="2" difference="0" hardness="Rubber"/>
+    </task>
+    <task id="9" name="H4 · Entrega" color="#1F4E78" meeting="true" start="2026-12-22" duration="0" complete="0" expand="true">
+    </task>
+  </tasks>
+  <resources>
+    <resource id="0" name="Nico" function="1" contacts="" phone="">
+      <rate name="standard" value="200"/>
+    </resource>
+    <resource id="1" name="Manu" function="2" contacts="" phone="">
+      <rate name="standard" value="160"/>
+    </resource>
+    <resource id="2" name="Guille" function="3" contacts="" phone="">
+      <rate name="standard" value="160"/>
+    </resource>
+  </resources>
+  <allocations>
+    <allocation task-id="10" resource-id="1" function="5" responsible="true" load="4.1667"/>
+    <allocation task-id="11" resource-id="0" function="12" responsible="true" load="12.5"/>
+    <allocation task-id="11" resource-id="1" function="12" responsible="false" load="18.75"/>
+    <allocation task-id="11" resource-id="2" function="12" responsible="false" load="18.75"/>
+    <allocation task-id="12" resource-id="0" function="4" responsible="true" load="12.5"/>
+    <allocation task-id="12" resource-id="1" function="4" responsible="false" load="12.5"/>
+    <allocation task-id="12" resource-id="2" function="4" responsible="false" load="12.5"/>
+    <allocation task-id="13" resource-id="0" function="4" responsible="true" load="11.25"/>
+    <allocation task-id="14" resource-id="0" function="4" responsible="true" load="25.0"/>
+    <allocation task-id="15" resource-id="0" function="4" responsible="true" load="31.25"/>
+    <allocation task-id="16" resource-id="0" function="4" responsible="true" load="25.0"/>
+    <allocation task-id="17" resource-id="0" function="4" responsible="true" load="18.75"/>
+    <allocation task-id="18" resource-id="0" function="12" responsible="true" load="3.5714"/>
+    <allocation task-id="18" resource-id="1" function="12" responsible="false" load="2.6786"/>
+    <allocation task-id="18" resource-id="2" function="12" responsible="false" load="2.6786"/>
+    <allocation task-id="19" resource-id="2" function="7" responsible="true" load="25.0"/>
+    <allocation task-id="20" resource-id="1" function="7" responsible="true" load="20.0"/>
+    <allocation task-id="21" resource-id="1" function="7" responsible="true" load="27.5"/>
+    <allocation task-id="22" resource-id="2" function="8" responsible="true" load="18.75"/>
+    <allocation task-id="23" resource-id="1" function="6" responsible="true" load="25.0"/>
+    <allocation task-id="24" resource-id="0" function="11" responsible="true" load="0.3676"/>
+    <allocation task-id="25" resource-id="2" function="8" responsible="true" load="25.0"/>
+    <allocation task-id="26" resource-id="1" function="7" responsible="true" load="12.5"/>
+    <allocation task-id="27" resource-id="2" function="7" responsible="true" load="31.25"/>
+    <allocation task-id="28" resource-id="2" function="9" responsible="true" load="12.5"/>
+    <allocation task-id="29" resource-id="2" function="9" responsible="true" load="18.75"/>
+    <allocation task-id="30" resource-id="1" function="5" responsible="true" load="25.0"/>
+    <allocation task-id="31" resource-id="1" function="7" responsible="true" load="29.1667"/>
+    <allocation task-id="32" resource-id="2" function="7" responsible="true" load="28.125"/>
+    <allocation task-id="33" resource-id="0" function="7" responsible="true" load="10.9375"/>
+    <allocation task-id="34" resource-id="1" function="6" responsible="true" load="31.25"/>
+    <allocation task-id="35" resource-id="2" function="6" responsible="true" load="25.0"/>
+    <allocation task-id="36" resource-id="1" function="6" responsible="true" load="29.1667"/>
+    <allocation task-id="37" resource-id="1" function="6" responsible="true" load="27.0833"/>
+    <allocation task-id="38" resource-id="2" function="10" responsible="true" load="13.125"/>
+    <allocation task-id="38" resource-id="1" function="10" responsible="false" load="13.125"/>
+    <allocation task-id="39" resource-id="2" function="7" responsible="true" load="20.0"/>
+    <allocation task-id="40" resource-id="0" function="11" responsible="true" load="12.5"/>
+    <allocation task-id="41" resource-id="0" function="4" responsible="true" load="4.4643"/>
+    <allocation task-id="42" resource-id="0" function="4" responsible="true" load="31.25"/>
+    <allocation task-id="43" resource-id="1" function="5" responsible="true" load="12.5"/>
+    <allocation task-id="45" resource-id="1" function="7" responsible="true" load="21.875"/>
+    <allocation task-id="46" resource-id="0" function="4" responsible="true" load="22.5"/>
+    <allocation task-id="47" resource-id="0" function="4" responsible="true" load="4.6875"/>
+    <allocation task-id="49" resource-id="0" function="4" responsible="true" load="5.7258"/>
+    <allocation task-id="49" resource-id="1" function="4" responsible="false" load="4.8387"/>
+    <allocation task-id="49" resource-id="2" function="4" responsible="false" load="4.8387"/>
+  </allocations>
+  <vacations/>
+  <previous>
+    <previous-tasks name="Plan base v0.1">
+      <previous-task id="5" start="2026-11-19" duration="0" meeting="true" super="false"/>
+      <previous-task id="0" start="2026-11-19" duration="2" meeting="false" super="true"/>
+      <previous-task id="11" start="2026-11-19" duration="2" meeting="false" super="false"/>
+      <previous-task id="10" start="2026-11-20" duration="1" meeting="false" super="false"/>
+      <previous-task id="1" start="2026-11-23" duration="23" meeting="false" super="true"/>
+      <previous-task id="13" start="2026-11-23" duration="1" meeting="false" super="false"/>
+      <previous-task id="12" start="2026-11-23" duration="2" meeting="false" super="false"/>
+      <previous-task id="14" start="2026-11-24" duration="2" meeting="false" super="false"/>
+      <previous-task id="17" start="2026-11-26" duration="2" meeting="false" super="false"/>
+      <previous-task id="15" start="2026-11-27" duration="2" meeting="false" super="false"/>
+      <previous-task id="16" start="2026-11-28" duration="3" meeting="false" super="false"/>
+      <previous-task id="41" start="2026-12-03" duration="2" meeting="false" super="false"/>
+      <previous-task id="42" start="2026-12-13" duration="3" meeting="false" super="false"/>
+      <previous-task id="2" start="2026-11-20" duration="24" meeting="false" super="true"/>
+      <previous-task id="19" start="2026-11-20" duration="2" meeting="false" super="false"/>
+      <previous-task id="22" start="2026-11-21" duration="2" meeting="false" super="false"/>
+      <previous-task id="18" start="2026-11-22" duration="2" meeting="false" super="false"/>
+      <previous-task id="20" start="2026-11-24" duration="2" meeting="false" super="false"/>
+      <previous-task id="21" start="2026-11-25" duration="2" meeting="false" super="false"/>
+      <previous-task id="26" start="2026-12-01" duration="1" meeting="false" super="false"/>
+      <previous-task id="24" start="2026-12-02" duration="2" meeting="false" super="false"/>
+      <previous-task id="28" start="2026-12-02" duration="2" meeting="false" super="false"/>
+      <previous-task id="25" start="2026-12-03" duration="2" meeting="false" super="false"/>
+      <previous-task id="27" start="2026-12-04" duration="3" meeting="false" super="false"/>
+      <previous-task id="31" start="2026-12-04" duration="4" meeting="false" super="false"/>
+      <previous-task id="32" start="2026-12-07" duration="3" meeting="false" super="false"/>
+      <previous-task id="33" start="2026-12-07" duration="5" meeting="false" super="false"/>
+      <previous-task id="40" start="2026-12-11" duration="3" meeting="false" super="false"/>
+      <previous-task id="3" start="2026-11-26" duration="21" meeting="false" super="true"/>
+      <previous-task id="23" start="2026-11-26" duration="3" meeting="false" super="false"/>
+      <previous-task id="30" start="2026-12-02" duration="1" meeting="false" super="false"/>
+      <previous-task id="29" start="2026-12-06" duration="2" meeting="false" super="false"/>
+      <previous-task id="34" start="2026-12-07" duration="3" meeting="false" super="false"/>
+      <previous-task id="35" start="2026-12-09" duration="5" meeting="false" super="false"/>
+      <previous-task id="36" start="2026-12-09" duration="4" meeting="false" super="false"/>
+      <previous-task id="37" start="2026-12-12" duration="3" meeting="false" super="false"/>
+      <previous-task id="38" start="2026-12-16" duration="2" meeting="false" super="false"/>
+      <previous-task id="39" start="2026-12-17" duration="2" meeting="false" super="false"/>
+      <previous-task id="4" start="2026-12-18" duration="1" meeting="false" super="true"/>
+      <previous-task id="43" start="2026-12-18" duration="1" meeting="false" super="false"/>
+      <previous-task id="6" start="2026-11-30" duration="0" meeting="true" super="false"/>
+      <previous-task id="7" start="2026-12-11" duration="0" meeting="true" super="false"/>
+      <previous-task id="8" start="2026-12-18" duration="0" meeting="true" super="false"/>
+      <previous-task id="9" start="2026-12-18" duration="0" meeting="true" super="false"/>
+    </previous-tasks>
+  </previous>
+  <roles roleset-name="Default"/>
+  <roles>
+    <role id="1" name="Jefe de proyecto"/>
+    <role id="2" name="GitAdmin y desarrollador"/>
+    <role id="3" name="Analista-diseñador y responsable de BD"/>
+    <role id="4" name="PM"/>
+    <role id="5" name="GitAdmin"/>
+    <role id="6" name="Desarrollo"/>
+    <role id="7" name="Diseño"/>
+    <role id="8" name="Diseño UI"/>
+    <role id="9" name="BD"/>
+    <role id="10" name="QA"/>
+    <role id="11" name="Documentación"/>
+    <role id="12" name="Todos"/>
+  </roles>
+</project>

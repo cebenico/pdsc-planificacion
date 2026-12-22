@@ -1,0 +1,29 @@
+title: PistaLibre
+description: Planificación del proyecto PistaLibre (PDSC, Universidad de Valladolid, curso 2026-27)
+lang: es
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+color_scheme: pistalibre
+mermaid:
+  version: "11.12.0"
+heading_anchors: true
+search_enabled: true
+aux_links:
+  GitHub: https://github.com/cebenico/pdsc-planificacion
+back_to_top: true
+back_to_top_text: Volver arriba
+footer_content: Planificación y Diseño de Sistemas Computacionales · Universidad de Valladolid · Curso 2026-27
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+# Se muestran dentro de planificacion/pbs, pfd y wbs, no como páginas sueltas
+exclude:
+  - PBS_alto_nivel_v0.1_diagrama.md
+  - PFD_v0.1.md
+  - WBS_v0.1.md
+  - PBS_real_2026-12-22.md
+  - PFD_real_2026-12-22.md
+  - WBS_real_2026-12-22.md

@@ -1,0 +1,26 @@
+th { background-color: #f4e7da; color: #6e2f17; text-align: left; }
+.site-title { font-weight: 700; color: #6e2f17 !important; }
+
+// Visor de diagramas (assets/js/visor.js)
+.visor { margin: 1rem 0 1.5rem; }
+.visor-marco { overflow: auto; max-height: 78vh; background: #fff; border: 1px solid #e6dacd; }
+.visor-marco.entero { max-height: none; }
+.visor-marco:fullscreen { max-height: none; padding: 1rem; border: 0; }
+.visor-marco img, .visor-marco svg { display: block; max-width: none !important; margin: auto; height: auto; }
+.visor-marco pre, .visor-marco code { padding: 0; margin: 0; border: 0; background: #fff; overflow: visible; }
+.visor-mandos { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; padding-top: .5rem; font-size: 14px; }
+@media print { .visor-mandos { display: none; } .visor-marco { max-height: none; overflow: visible; } .visor-marco img, .visor-marco svg { width: 100% !important; } }
+
+// Equipo
+.equipo { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+.miembro { text-align: center; }
+.miembro p { margin: .25rem 0; }
+.miembro .nombre { font-weight: 700; color: #6e2f17; }
+.miembro .rol { font-size: 14px; color: #6b625a; }
+.foto { position: relative; width: 150px; height: 150px; margin: 0 auto .75rem; border-radius: 50%; overflow: hidden; background: #f4e7da; display: grid; place-items: center; }
+.foto span { font-size: 56px; font-weight: 700; color: #6e2f17; }
+.foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.radares { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: .5rem 0 1.5rem; }
+.radares img { width: 100%; height: auto; }
+.radar-nombre { font-weight: 700; color: #6e2f17; margin-bottom: 0; }
+@media (max-width: 700px) { .radares { grid-template-columns: 1fr; } }
